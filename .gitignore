@@ -1,0 +1,14 @@
+node_modules/
+koda-api/node_modules/
+dist/
+dist-electron/
+.env
+.env.*
+!.env.example
+koda-api/.env
+koda-api/.env.*
+!koda-api/.env.example
+koda-api/.vercel/
+*.log
+.DS_Store
+Thumbs.db

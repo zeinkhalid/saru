@@ -1,0 +1,14 @@
+{
+  "name": "koda-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless Gemini API proxy for Koda Desktop App (keeps GEMINI_API_KEY hidden from users)",
+  "dependencies": {
+    "@google/genai": "^3.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@vercel/node": "^4.0.0",
+    "typescript": "^5.7.2"
+  }
+}
